@@ -20,3 +20,7 @@ A 3-LED traffic light hardware module designed in LibrePCB using specific throug
 ## 🚀 Usage
 
 Open the `.lppz` project in **LibrePCB** to view schematic designs, PCB layouts, and 3D renderings.
+
+## 🌐 Website
+
+* *LibrePCB Software:* [https://librepcb.org](https://librepcb.org)
